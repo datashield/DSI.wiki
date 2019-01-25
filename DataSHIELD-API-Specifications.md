@@ -1,5 +1,3 @@
-# DataSHIELD API
-
 Preliminary specifications for the definition of a DataSHIELD API.
 
 ## Connection Methods
